@@ -1,0 +1,801 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智境 | 城市现代化治理AI"天空地一体"解决方案</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="StaggeredMenu.css">
+</head>
+
+<body>
+    <!-- 扫描线效果 -->
+    <div class="scanlines"></div>
+
+    <!-- 粒子背景 -->
+
+
+    <!-- 导航栏 (StaggeredMenu) -->
+    <div id="staggered-menu-container" style="position: fixed; top: 0; left: 0; width: 100%; height: 0; z-index: 1000;">
+    </div>
+
+    <!-- 首页Banner -->
+    <section class="hero">
+        <div id="prism-container" class="prism-bg"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="line">智境</span>
+                <span class="line sub">城市现代化治理AI</span>
+                <span class="line gradient">"天空地一体"解决方案</span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="typing-text">全域智能采算升级环境治理效能</span>
+                <span class="typing-text delay">多维监测预警筑牢城市安全屏障</span>
+            </p>
+            <div class="hero-cta">
+                <a href="products.html" class="btn-primary">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">探索产品体系</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="cases.html" class="btn-secondary">
+                    <span>查看成功案例</span>
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-value" data-count="6">0</span>
+                    <span class="stat-label">核心产品</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value" data-count="7">0</span>
+                    <span class="stat-label">智能硬件</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value" data-count="100">0</span>
+                    <span class="stat-suffix">+</span>
+                    <span class="stat-label">落地案例</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下探索</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心痛点 -->
+    <section class="challenges">
+        <div class="section-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="section-container">
+            <h2 class="section-question-title">我们解决了什么问题？</h2>
+            <div class="section-header">
+                <span class="section-tag">CHALLENGES</span>
+                <h2 class="section-title">破解城市治理<span class="highlight">三大核心难题</span></h2>
+                <p class="section-desc">有限管理资源与无限治理细节的矛盾，亟需智境AI方案赋能转型</p>
+            </div>
+            <div class="challenges-grid">
+                <div class="challenge-card" data-aos="fade-up">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-number">01</div>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="32" cy="32" r="28" />
+                            <circle cx="32" cy="32" r="18" />
+                            <circle cx="32" cy="32" r="8" />
+                            <path d="M32 4v12M32 48v12M4 32h12M48 32h12" />
+                        </svg>
+                    </div>
+                    <h3 class="card-title">感知不全时</h3>
+                    <p class="card-desc">依赖人工，无法全时全域监控</p>
+                    <div class="card-line"></div>
+                </div>
+                <div class="challenge-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-number">02</div>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M8 48l16-16 12 12 20-28" />
+                            <circle cx="8" cy="48" r="4" />
+                            <circle cx="24" cy="32" r="4" />
+                            <circle cx="36" cy="44" r="4" />
+                            <circle cx="56" cy="16" r="4" />
+                        </svg>
+                    </div>
+                    <h3 class="card-title">处置效率不高</h3>
+                    <p class="card-desc">流程冗长，人力时间成本高昂</p>
+                    <div class="card-line"></div>
+                </div>
+                <div class="challenge-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-glow"></div>
+                    <div class="card-border"></div>
+                    <div class="card-number">03</div>
+                    <div class="card-icon">
+                        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="8" y="8" width="48" height="48" rx="4" />
+                            <path d="M8 24h48M24 24v32" />
+                            <circle cx="40" cy="40" r="10" />
+                            <path d="M40 34v12M34 40h12" />
+                        </svg>
+                    </div>
+                    <h3 class="card-title">决策依据不足</h3>
+                    <p class="card-desc">数据缺失，资源配置缺乏支撑</p>
+                    <div class="card-line"></div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下探索</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 核心能力 -->
+    <section class="capabilities" id="capabilities">
+        <div class="particles-container" id="particles-js"></div>
+        <div class="section-container">
+            <h2 class="section-question-title">我们是如何解决的？</h2>
+            <div class="section-header">
+                <span class="section-tag">CAPABILITIES</span>
+                <h2 class="section-title">三大核心模块 <span class="highlight">重塑城市治理逻辑</span></h2>
+            </div>
+            <div class="capabilities-wrapper">
+                <div class="capability-card" onclick="switchTab(this, 'business')">
+                    <div class="cap-glow"></div>
+                    <div class="cap-icon-wrap">
+                        <div class="cap-icon">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="10" y="20" width="60" height="45" rx="4" />
+                                <path d="M10 32h60" />
+                                <circle cx="20" cy="26" r="2" />
+                                <circle cx="28" cy="26" r="2" />
+                                <path d="M18 42h25M18 50h35M18 58h20" />
+                                <rect x="50" y="40" width="15" height="20" rx="2" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="cap-content">
+                        <span class="cap-tag">管得好</span>
+                        <h3>业务基础模块</h3>
+                        <p>智能优化日常运行</p>
+                        <div class="cap-detail">5A业务为基础，全流程闭环管理</div>
+                    </div>
+                </div>
+                <div class="capability-card featured active" onclick="switchTab(this, 'decision')">
+                    <div class="cap-glow"></div>
+                    <div class="featured-badge">核心</div>
+                    <div class="cap-icon-wrap">
+                        <div class="cap-icon">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <circle cx="40" cy="40" r="28" />
+                                <circle cx="40" cy="40" r="18" />
+                                <circle cx="40" cy="40" r="8" />
+                                <path d="M40 8v10M40 62v10M8 40h10M62 40h10" />
+                                <path d="M18 18l7 7M55 55l7 7M18 62l7-7M55 25l7-7" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="cap-content">
+                        <span class="cap-tag">谋得远</span>
+                        <h3>AI决策模块</h3>
+                        <p>数据驱动顶层决策</p>
+                        <div class="cap-detail">垂直知识库+智能分析模型</div>
+                    </div>
+                </div>
+                <div class="capability-card" onclick="switchTab(this, 'visual')">
+                    <div class="cap-glow"></div>
+                    <div class="cap-icon-wrap">
+                        <div class="cap-icon">
+                            <svg viewBox="0 0 80 80" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="5" y="12" width="70" height="50" rx="4" />
+                                <path d="M5 22h70" />
+                                <rect x="12" y="28" width="25" height="28" rx="2" />
+                                <rect x="43" y="28" width="25" height="28" rx="2" />
+                                <circle cx="24" cy="42" r="8" />
+                                <path d="M50 34h12M50 42h8M50 50h10" />
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="cap-content">
+                        <span class="cap-tag">治得精</span>
+                        <h3>全景可视模块</h3>
+                        <p>闭环赋能监管升级</p>
+                        <div class="cap-detail">全景驾驶舱，实时调度指挥</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Capability Details Area -->
+            <div class="capability-details-area">
+                <!-- Business Basic Details -->
+                <div id="tab-business" class="detail-content">
+                    <h3 class="detail-module-title">业务基础模块 <span class="highlight-text">智能优化日常运行</span></h3>
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <h4>行为精准引导</h4>
+                            <p>识别高发时段与点位，实现靶向宣传、人员精准派驻。减少“人海战术”，降低人力成本，提升值守效率。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>三方检查模式升级</h4>
+                            <p>从“人工巡查”转向“AI监测 + 人工研判”协同模式。AI实现7×24小时智能监测，人力专注于标准制定与数据分析。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>作业精准高效</h4>
+                            <p>智能体全天候值守，替代重复劳动，提升作业响应速度与准确性。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- AI Decision Details (Default Active) -->
+                <div id="tab-decision" class="detail-content active">
+                    <h3 class="detail-module-title">AI决策模块 <span class="highlight-text">数据驱动顶层决策</span></h3>
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <h4>政策评估与优化</h4>
+                            <p>监测违规行为与居民适应度，辅助调整投放时间与清运策略。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>管理决策支持</h4>
+                            <p>生成“健康度画像”与趋势报告，识别薄弱环节，支撑中长期规划。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>资源动态配置</h4>
+                            <p>依据数据精准匹配垃圾桶站与垃圾量，支持“撤桶并站”与资源优化。</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panoramic Visual Details -->
+                <div id="tab-visual" class="detail-content">
+                    <h3 class="detail-module-title">全景可视模块 <span class="highlight-text">闭环赋能监管升级</span></h3>
+                    <div class="detail-grid">
+                        <div class="detail-item">
+                            <h4>全流程闭环</h4>
+                            <p>自动识别→生成案件→任务触发→整改反馈。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>责任透明化</h4>
+                            <p>通过小程序实时通知与反馈，减少问题滞留。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>数据可视化看板</h4>
+                            <p>直观展示问题分布、责任单位绩效、区域排名等。</p>
+                        </div>
+                        <div class="detail-item">
+                            <h4>从“人防”到“技防”</h4>
+                            <p>实现24小时全覆盖监管，提升效率与响应速度</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下探索</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 六大产品 -->
+    <section class="products">
+        <div class="section-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="section-container">
+            <h2 class="section-question-title">我们有哪些产品？</h2>
+            <div class="section-header">
+                <span class="section-tag">PRODUCTS</span>
+                <h2 class="section-title">六大垂直产品 <span class="highlight">覆盖城市治理全场景</span></h2>
+            </div>
+            <div class="products-grid">
+                <a href="products.html#waste" class="product-card">
+                    <div class="product-glow"></div>
+                    <div class="product-icon">
+                        <img src="assets/垃圾分类.png" alt="垃圾分类">
+                    </div>
+                    <div class="product-info">
+                        <h3>垃小智</h3>
+                        <p>垃圾分类</p>
+                    </div>
+                    <div class="product-arrow">→</div>
+                </a>
+                <a href="products.html#order" class="product-card">
+                    <div class="product-glow"></div>
+                    <div class="product-icon">
+                        <img src="assets/秩序治理.png" alt="秩序治理">
+                    </div>
+                    <div class="product-info">
+                        <h3>序小智</h3>
+                        <p>秩序治理</p>
+                    </div>
+                    <div class="product-arrow">→</div>
+                </a>
+                <a href="products.html#road" class="product-card">
+                    <div class="product-glow"></div>
+                    <div class="product-icon">
+                        <img src="assets/主次干道环境.png" alt="主次干道环境">
+                    </div>
+                    <div class="product-info">
+                        <h3>巡小智</h3>
+                        <p>主次干道环境</p>
+                    </div>
+                    <div class="product-arrow">→</div>
+                </a>
+                <a href="products.html#alley" class="product-card">
+                    <div class="product-glow"></div>
+                    <div class="product-icon">
+                        <img src="assets/背街小巷环境.png" alt="背街小巷环境">
+                    </div>
+                    <div class="product-info">
+                        <h3>巷小智</h3>
+                        <p>背街小巷环境</p>
+                    </div>
+                    <div class="product-arrow">→</div>
+                </a>
+                <a href="products.html#park" class="product-card">
+                    <div class="product-glow"></div>
+                    <div class="product-icon">
+                        <img src="assets/园林河湖.png" alt="园林河湖">
+                    </div>
+                    <div class="product-info">
+                        <h3>空小智</h3>
+                        <p>园林河湖</p>
+                    </div>
+                    <div class="product-arrow">→</div>
+                </a>
+                <a href="products.html#safety" class="product-card">
+                    <div class="product-glow"></div>
+                    <div class="product-icon">
+                        <img src="assets/公共安全隐患.png" alt="公共安全隐患">
+                    </div>
+                    <div class="product-info">
+                        <h3>安小智</h3>
+                        <p>公共安全隐患</p>
+                    </div>
+                    <div class="product-arrow">→</div>
+                </a>
+            </div>
+            <div class="section-cta">
+                <a href="products.html" class="btn-primary">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">查看全部产品</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下探索</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 智能硬件 -->
+    <section class="hardware" id="hardware">
+        <div class="particles-container" id="particles-hardware"></div>
+        <div class="section-container">
+            <h2 class="section-question-title">我们如何构建AI感知模式体系？</h2>
+            <div class="section-header">
+                <span class="section-tag">HARDWARE</span>
+                <h2 class="section-title">硬核智能硬件 <span class="highlight">构建全域感知网络</span></h2>
+                <p class="section-desc">多场景灵活适配，实现全域无死角数据采集</p>
+            </div>
+            <div class="hardware-showcase">
+                <div class="hardware-grid">
+                    <div class="hw-card active" onclick="switchHardware(this, 'sentry')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-sentry.png" alt="720°静态哨兵">
+                        </div>
+                        <span>720°静态哨兵</span>
+                    </div>
+                    <div class="hw-card" onclick="switchHardware(this, 'drone')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-drone.png" alt="无人机遥感">
+                        </div>
+                        <span>无人机遥感</span>
+                    </div>
+                    <div class="hw-card" onclick="switchHardware(this, 'helmet')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-helmet.png" alt="AI头盔">
+                        </div>
+                        <span>AI头盔</span>
+                    </div>
+                    <div class="hw-card" onclick="switchHardware(this, 'backpack')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-backpack.png" alt="AI背包">
+                        </div>
+                        <span>AI背包</span>
+                    </div>
+                    <div class="hw-card" onclick="switchHardware(this, 'patrol')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-patrol-car.png" alt="智能巡检车">
+                        </div>
+                        <span>智能巡检车</span>
+                    </div>
+                    <div class="hw-card" onclick="switchHardware(this, 'panoramic')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-panoramic-car.png" alt="全景巡查车">
+                        </div>
+                        <span>全景巡查车</span>
+                    </div>
+                    <div class="hw-card" onclick="switchHardware(this, 'recorder')">
+                        <div class="hw-icon">
+                            <img src="assets/hw-recorder.png" alt="执法记录仪">
+                        </div>
+                        <span>执法记录仪</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Hardware Details Area -->
+            <div class="hardware-details-area">
+                <!-- Sentry -->
+                <div id="hw-sentry" class="hw-detail-content active">
+                    <h3 class="hw-detail-title">720°静态“哨兵”</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>垃圾桶站秩序、电动车违规入户</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>视角稳定，无需人工投入</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>辐射范围半径20米</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Drone -->
+                <div id="hw-drone" class="hw-detail-content">
+                    <h3 class="hw-detail-title">无人机+“遥感”</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>生态林巡查、河湖巡查、海岸线垃圾巡查</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>多种场景无人机适应高度要求</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>低空+卫星遥感</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Helmet -->
+                <div id="hw-helmet" class="hw-detail-content">
+                    <h3 class="hw-detail-title">720°AI头盔</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>背街小巷、门前三包、卫生死角</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>无死角覆盖，步行轻便</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>步行4.5Km/h、半径20m</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Backpack -->
+                <div id="hw-backpack" class="hw-detail-content">
+                    <h3 class="hw-detail-title">720°AI背包</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>背街小巷、门前三包、卫生死角</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>灵活深入，步行+飞行</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>步行4.5Km/h、半径20m</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Patrol Car -->
+                <div id="hw-patrol" class="hw-detail-content">
+                    <h3 class="hw-detail-title">720°AI空地一体 电动巡检车</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>背街小巷、门前三包、卫生死角</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>非机动车道视角的快速覆盖，步行轻便</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>车速30Km/h、半径20m</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panoramic Car -->
+                <div id="hw-panoramic" class="hw-detail-content">
+                    <h3 class="hw-detail-title">720°AI全景巡查车</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>主次干道道路环境</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>高效安全</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>时速最高80Km/h,半径20m</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recorder -->
+                <div id="hw-recorder" class="hw-detail-content">
+                    <h3 class="hw-detail-title">执法记录仪</h3>
+                    <div class="hw-detail-grid">
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">典型场景</span>
+                            <p>背街小巷、门前三包、卫生死角</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">特点</span>
+                            <p>无死角覆盖，步行轻便</p>
+                        </div>
+                        <div class="hw-detail-item">
+                            <span class="hw-detail-label">速度空间</span>
+                            <p>步行4.5Km/h、半径20m</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="hardware.html" class="btn-primary">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">查看硬件详情</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下探索</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 案例展示 -->
+    <section class="cases">
+        <div class="section-bg">
+            <div class="grid-overlay"></div>
+        </div>
+        <div class="section-container">
+            <h2 class="section-question-title">我们有哪些标杆落地项目？</h2>
+            <div class="section-header">
+                <span class="section-tag">CASES</span>
+                <h2 class="section-title">标杆案例落地 <span class="highlight">见证智能治理实效</span></h2>
+                <p class="section-desc">覆盖垃圾分类、秩序治理、道路巡检等全场景，多地成功落地验证</p>
+            </div>
+            <div class="cases-grid">
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-tag">序小智</span>
+                        <span class="case-location">北京某区</span>
+                    </div>
+                    <h3>街区秩序治理</h3>
+                    <p class="case-detail">30点位24h监测｜乱街变靓街</p>
+                    <div class="case-line"></div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-tag">巡小智</span>
+                        <span class="case-location">多城区200条道路</span>
+                    </div>
+                    <h3>道路智能巡检</h3>
+                    <p class="case-detail">效率提升50%｜消除停车隐患</p>
+                    <div class="case-line"></div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-tag">垃小智</span>
+                        <span class="case-location">北京某街道98处桶站</span>
+                    </div>
+                    <h3>桶站无人值守</h3>
+                    <p class="case-detail">案件量增3.5倍｜整改时效提2倍</p>
+                    <div class="case-line"></div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-tag">空小智</span>
+                        <span class="case-location">某市全流域</span>
+                    </div>
+                    <h3>河湖全域巡检</h3>
+                    <p class="case-detail">月度全覆盖｜支撑河长制考核</p>
+                    <div class="case-line"></div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-tag">安小智</span>
+                        <span class="case-location">单元门/电梯</span>
+                    </div>
+                    <h3>电动车零入楼</h3>
+                    <p class="case-detail">事前阻断｜降低火灾风险</p>
+                    <div class="case-line"></div>
+                </div>
+                <div class="case-card">
+                    <div class="case-header">
+                        <span class="case-tag">巷小智</span>
+                        <span class="case-location">北京某区40天运行</span>
+                    </div>
+                    <h3>背街小巷巡检</h3>
+                    <p class="case-detail">案件数增56%｜整改时长缩13%</p>
+                    <div class="case-line"></div>
+                </div>
+            </div>
+            <div class="section-cta">
+                <a href="cases.html" class="btn-primary">
+                    <span class="btn-bg"></span>
+                    <span class="btn-text">查看完整案例</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>向下探索</span>
+            <div class="scroll-line">
+                <div class="scroll-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 底部栏 -->
+    <footer class="site-footer">
+        <div class="section-container">
+            <div class="footer-grid">
+                <!-- Col 1: Brand & Image -->
+                <div class="footer-brand">
+                    <img src="assets/footer-image.png" alt="智境 AI" class="footer-img">
+                </div>
+
+                <!-- Col 2: Quick Links -->
+                <div class="footer-links-col">
+                    <h3 class="footer-heading">快速链接</h3>
+                    <ul class="quick-links">
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="products.html">产品体系</a></li>
+                        <li><a href="hardware.html">智能硬件</a></li>
+                        <li><a href="technology.html">技术架构</a></li>
+                        <li><a href="cases.html">案例展示</a></li>
+                        <li><a href="about.html">关于我们</a></li>
+                    </ul>
+                </div>
+
+                <!-- Col 3: Contact Info -->
+                <div class="footer-contact">
+                    <h3 class="footer-heading">联系我们</h3>
+                    <div class="contact-list">
+                        <div class="contact-item-sm">
+                            <span class="contact-icon-sm">�</span>
+                            <span>13522412591</span>
+                        </div>
+                        <div class="contact-item-sm">
+                            <span class="contact-icon-sm">✉️</span>
+                            <span>liuxiehui@tsingyangroup.com</span>
+                        </div>
+                        <div class="contact-item-sm">
+                            <span class="contact-icon-sm">📍</span>
+                            <span>北京市海淀区北三环中路44号院（海淀文教产业园）C座418</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-copyright">
+                <p>&copy; 2026 智境AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="particles.js"></script>
+    <script src="script.js"></script>
+    <script type="module">
+        import { Prism } from './prism.js?v=2';
+        import { StaggeredMenu } from './StaggeredMenu.js';
+
+        document.addEventListener('DOMContentLoaded', () => {
+            // Initialize StaggeredMenu
+            const menuContainer = document.getElementById('staggered-menu-container');
+            if (menuContainer) {
+                new StaggeredMenu(menuContainer, {
+                    items: [
+                        { label: '首页', link: 'index.html' },
+                        { label: '产品体系', link: 'products.html' },
+                        { label: '智能硬件', link: 'hardware.html' },
+                        { label: '技术架构', link: 'technology.html' },
+                        { label: '案例展示', link: 'cases.html' },
+                        { label: '关于我们', link: 'about.html' }
+                    ],
+                    socialItems: [
+                        { label: 'WeChat', link: '#' },
+                        { label: 'Email', link: 'mailto:liuxiehui@tsingyangroup.com' }
+                    ],
+                    menuButtonColor: '#ffffff',
+                    openMenuButtonColor: '#000000',
+                    isFixed: true,
+                    colors: ['#0f172a', '#1e293b', '#334155'], // Dark theme colors matching the site
+                    accentColor: '#00f0ff' // Cyberpunk blue accent
+                });
+            }
+
+            const container = document.getElementById('prism-container');
+            if (container) {
+                try {
+                    console.log('Main: Found prism container, initializing...');
+                    new Prism(container, {
+                        animationType: "rotate",
+                        timeScale: 0.5,
+                        height: 3.5,
+                        baseWidth: 5.5,
+                        scale: 3.6,
+                        hueShift: 0,
+                        colorFrequency: 1,
+                        noise: 0,
+                        glow: 1,
+                        suspendWhenOffscreen: true
+                    });
+                } catch (err) {
+                    console.error('Main: Failed to initialize Prism:', err);
+                }
+            } else {
+                console.error('Main: Prism container not found!');
+            }
+        });
+    </script>
+</body>
+
+</html>
